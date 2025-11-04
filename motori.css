@@ -1,0 +1,19 @@
+.navimg{
+    height: 70px;
+    width: 40%;
+}
+
+.titolo{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+li {
+  list-style: none; 
+}
+
+.imgprodotti{
+    height: 80%;
+    width: 80%; 
+}
+.specificapezzi{
+    font-family: unset;
+}
